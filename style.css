@@ -1,0 +1,168 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: skyblue;
+    color: #fff;
+    padding: 20px 395px;
+    text-align: center;
+}
+
+.heading {
+    font-size: 36px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.537);
+}
+
+.regborder {
+    background-image: url('https://ism-india.org/static/images/corporate_training_img3.png');
+        background-size: cover;
+        background-position: center;
+    padding: 100px;
+}
+
+.button1 {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.About {
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.button2 {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.spkrs {
+    
+    padding: 65px  95px;
+}
+.conf {
+        background-color: seashell;
+        border:3px solid black;
+        border-radius: 12px;
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.49);
+        padding: 25px 20px;
+}
+
+.conferences { 
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+} 
+
+.Conferences{
+    background-color: rgba(0, 0, 128, 0.132);
+    padding: 65px 395px;
+}
+
+.navbar {
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    list-style-type: none;
+}
+
+.navbar2 {
+    background-color: #333;
+    padding: 10px 15px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    list-style-type: none; 
+}
+
+.speakers {
+    display: flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    list-style-type: none;
+    flex-wrap: wrap;
+}
+
+.speaker {
+    border:3px solid plum;
+}   
+
+.spkrs {
+    padding: 65px 300px;
+}
+.sponsors {
+    display: flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    list-style-type: none;
+    flex-wrap: wrap;
+}
+
+.sprs {
+    background-color: rgba(107, 101, 101, 0.455);
+    padding: 25px 100px;
+    line-height: 1.6;
+
+}
+
+.syp {
+        background-color: seashell;
+        border:3px solid black;
+        border-radius: 12px;
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.49);
+        padding: 25px 20px;
+}
+
+.Plan {
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+}
+
+.plan {
+    background-color: rgba(18, 18, 126, 0.184);
+    padding: 65px 395px;
+    line-height: 1.6;
+}
+
+.news {
+    background-color: white;
+    padding: 65px 395px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction:row;
+}
+
+main {
+    padding: 20px;
+}
+
+.prefooter {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 15px;
+}
+
+footer {
+    border-top: 1px solid rgb(106, 98, 98);
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 15px; 
+    position: relative; 
+}
+
